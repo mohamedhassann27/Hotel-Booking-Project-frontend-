@@ -2,9 +2,13 @@ import Image from "next/image";
 import signOutAction from "@/actions/signOutAction";
 import { Button } from "@/components/ui/button";
 import { signOut } from "@/auth";
+// import { getTranslations } from "next-intl/server";
+// import { revalidatePath } from "next/cache";
+
 
 export default async function Home() {
 
+  // const t = await getTranslations('HomePage')
   return (
     <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans">
       <main className="flex flex-1 w-full max-w-7xl flex-col items-center justify-between py-32 px-16  sm:items-start">

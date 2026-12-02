@@ -1,0 +1,69 @@
+{
+    "common": {
+        "welcome": "مرحبًا",
+        "loading": "جارٍ التحميل...",
+        "save": "حفظ",
+        "cancel": "إلغاء",
+        "delete": "حذف",
+        "edit": "تعديل",
+        "search": "بحث",
+        "back": "رجوع",
+        "continue": "متابعة",
+        "confirm": "تأكيد",
+        "close": "إغلاق"
+    },
+
+    "auth": {
+
+        "login": {
+            "title": "مرحبًا بعودتك",
+            "description": "سجّل الدخول إلى حسابك للوصول إلى حجوزاتك وإدارتها بكل سهولة.",
+            "heroTitle": "رحلتك القادمة تبدأ من هنا.",
+            "heroDescription": "اكتشف أماكن إقامة استثنائية، واجعل كل رحلة تجربة لا تُنسى.",
+            "emailLabel": "البريد الإلكتروني",
+            "emailPlaceholder": "أدخل بريدك الإلكتروني",
+            "passwordLabel": "كلمة المرور",
+            "passwordPlaceholder": "أدخل كلمة المرور",
+            "forgotPassword": "هل نسيت كلمة المرور؟",
+            "submit": "تسجيل الدخول",
+            "submitting": "جارٍ تسجيل الدخول...",
+            "orContinueWith": "أو تابع باستخدام",
+            "noAccount": "ليس لديك حساب؟",
+            "signUp": "إنشاء حساب",
+            "google": "تسجيل الدخول باستخدام جوجل"
+        },
+
+        "register": {
+            "title": "أنشئ حسابك",
+            "description": "انضم إلى Aura Stays واكتشف أماكن إقامة استثنائية حول العالم.",
+            "heroTitle": "ابدأ رحلتك نحو تجارب إقامة استثنائية.",
+            "heroDescription": "اكتشف ملاذات مختارة بعناية، ورحلات لا تُنسى، وتجارب ضيافة مميزة حول العالم.",
+            "nameLabel": "الاسم بالكامل",
+            "namePlaceholder": "أدخل اسمك بالكامل",
+            "emailLabel": "البريد الإلكتروني",
+            "emailPlaceholder": "أدخل بريدك الإلكتروني",
+            "passwordLabel": "كلمة المرور",
+            "passwordPlaceholder": "أنشئ كلمة مرور",
+            "confirmPasswordLabel": "تأكيد كلمة المرور",
+            "confirmPasswordPlaceholder": "أعد إدخال كلمة المرور",
+            "forgotPassword": "هل نسيت كلمة المرور؟",
+            "submit": "إنشاء حساب",
+            "submitting": "جارٍ إنشاء حسابك...",
+            "orContinueWith": "أو تابع باستخدام",
+            "haveAccount": "لديك حساب بالفعل؟",
+            "signIn": "تسجيل الدخول",
+            "google":"تسجيل الدخول باستخدام جوجل"
+        }
+    },
+
+    "validation": {
+        "required": "هذا الحقل مطلوب.",
+        "invalidEmail": "يرجى إدخال بريد إلكتروني صحيح.",
+        "passwordMinLength": "يجب ألا تقل كلمة المرور عن 6 أحرف.",
+        "passwordsDontMatch": "كلمتا المرور غير متطابقتين."
+    },
+
+    "HomePage": {
+        "title": "أهلًا بالعالم!"
+    }
+}

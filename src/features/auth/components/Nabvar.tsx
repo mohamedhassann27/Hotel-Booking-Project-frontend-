@@ -1,7 +1,7 @@
 import { ModeToggle } from './ModeToggle'
 import LangToggle from './LangToggle'
 
-function Navbar() {
+async function Navbar() {
     return (
         <nav className="bg-white dark:bg-background border-b border-border">
             <div className="max-w-7xl mx-auto flex items-center justify-between w-full p-4">
