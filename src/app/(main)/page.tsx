@@ -2,6 +2,7 @@ import Image from "next/image";
 import signOutAction from "@/actions/signOutAction";
 import { Button } from "@/components/ui/button";
 import { signOut } from "@/auth";
+import Link from "next/link";
 // import { getTranslations } from "next-intl/server";
 // import { revalidatePath } from "next/cache";
 

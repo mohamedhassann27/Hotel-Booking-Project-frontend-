@@ -3,6 +3,11 @@ import loginImage from "@/assets/login.png"
 import { LoginForm } from "@/features/auth/login/components/LoginForm"
 import {getLocale, getTranslations} from 'next-intl/server';
 
+export const metadata= {
+    title: "Login",
+    description: "Login page"
+}
+
 async function page() {
 
     const locale= await getLocale()

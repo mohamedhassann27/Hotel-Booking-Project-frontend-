@@ -1,7 +1,7 @@
-import { ModeToggle } from './ModeToggle'
-import LangToggle from './LangToggle'
+import { ModeToggle } from '../../../components/shared/ModeToggle'
+import LangToggle from '../../../components/shared/LangToggle'
 
-async function Navbar() {
+async function AuthNavbar() {
     return (
         <nav className="bg-white dark:bg-background border-b border-border">
             <div className="max-w-7xl mx-auto flex items-center justify-between w-full p-4">
@@ -15,4 +15,4 @@ async function Navbar() {
     )
 }
 
-export default Navbar
+export default AuthNavbar

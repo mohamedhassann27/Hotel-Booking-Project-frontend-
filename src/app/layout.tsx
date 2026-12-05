@@ -5,6 +5,7 @@ import { ThemeProvider } from "@/components/shared/ThemeProvider";
 import { Toaster } from "sonner";
 import {NextIntlClientProvider} from 'next-intl';
 import { getLocale } from "next-intl/server";
+import Navbar from "@/components/shared/Navbar";
 
 
 const geistSans = Geist({
@@ -37,7 +38,9 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
-          <NextIntlClientProvider>{children}</NextIntlClientProvider>
+          <NextIntlClientProvider>
+              {children}
+          </NextIntlClientProvider>
         </ThemeProvider>
         <Toaster/>
       </body>

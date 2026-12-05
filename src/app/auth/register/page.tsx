@@ -3,6 +3,11 @@ import registerImage from "@/assets/login.png"
 import { RegisterForm } from "@/features/auth/register/components/RegisterForm"
 import {getTranslations} from 'next-intl/server';
 
+export const metadata= {
+    title: "Register",
+    description: "Register page"
+}
+
 async function page() {
     const t= await getTranslations('auth.register')
     return (
