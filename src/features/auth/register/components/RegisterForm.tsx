@@ -14,6 +14,7 @@ import registerSchema from "../../schemas/registerSchema";
 import registerAction from "@/actions/registerAction";
 import { useRouter } from "next/navigation";
 import { toast } from "sonner";
+import {useTranslations} from 'next-intl';
 
 
 
@@ -44,28 +45,14 @@ export function RegisterForm() {
             return toast.error("An error occurred during registration. Please try again later.", {position: "top-center"});
         }
         // console.log(data);
-    
-    
-    // toast("You submitted the following values:", {
-    //   description: (
-    //     <pre className="mt-2 w-[320px] overflow-x-auto rounded-md bg-code p-4 text-code-foreground">
-    //       <code>{JSON.stringify(data, null, 2)}</code>
-    //     </pre>
-    //   ),
-    //   position: "bottom-right",
-    //   classNames: {
-    //     content: "flex flex-col gap-2",
-    //   },
-    //   style: {
-    //     "--border-radius": "calc(var(--radius)  + 4px)",
-    //   } as React.CSSProperties,
-    // });
     }
 
+    const t= useTranslations('auth.register')
     return (
-        <>
-            <div className="mb-4">
-                <h2 className="text-3xl font-bold">Create Your Account</h2>
+        <div className="py-1">
+            <div className="mb-6">
+                <h2 className="text-3xl font-bold mb-1">{t('title')}</h2>
+                <p>{t('description')}</p>
             </div>
 
             <form id="form-rhf-demo" onSubmit={form.handleSubmit(onSubmit)}>
@@ -75,12 +62,12 @@ export function RegisterForm() {
                 control={form.control}
                 render={({ field, fieldState }) => (
                     <Field data-invalid={fieldState.invalid}>
-                    <FieldLabel htmlFor="form-rhf-demo-name">FullName</FieldLabel>
+                    <FieldLabel htmlFor="form-rhf-demo-name">{t('nameLabel')}</FieldLabel>
                     <Input
                         {...field}
                         id="form-rhf-demo-name"
                         aria-invalid={fieldState.invalid}
-                        placeholder="Mohamed Hassan"
+                        placeholder={t('namePlaceholder')}
                         // autoComplete="off"
                         type="text"
                         className="py-4.5 text-lg"
@@ -96,12 +83,12 @@ export function RegisterForm() {
                 control={form.control}
                 render={({ field, fieldState }) => (
                     <Field data-invalid={fieldState.invalid}>
-                    <FieldLabel htmlFor="form-rhf-demo-email">Email</FieldLabel>
+                    <FieldLabel htmlFor="form-rhf-demo-email">{t('emailLabel')}</FieldLabel>
                     <Input
                         {...field}
                         id="form-rhf-demo-email"
                         aria-invalid={fieldState.invalid}
-                        placeholder="mohamed@example.com"
+                        placeholder={t('emailPlaceholder')}
                         // autoComplete="off"
                         type="email"
                         className="py-4.5 text-lg"
@@ -118,16 +105,16 @@ export function RegisterForm() {
                 render={({ field, fieldState }) => (
                     <Field data-invalid={fieldState.invalid}>
                     <div className="flex items-center">
-                        <FieldLabel htmlFor="form-rhf-demo-password">Password</FieldLabel>
+                        <FieldLabel htmlFor="form-rhf-demo-password">{t('passwordLabel')}</FieldLabel>
                         <a href="#" className="ml-auto inline-block text-sm underline-offset-4 hover:underline">
-                            Forgot your password?
+                            {t('forgotPassword')}
                         </a>
                         </div>
                     <Input
                         {...field}
                         id="form-rhf-demo-password"
                         aria-invalid={fieldState.invalid}
-                        placeholder="Enter your password"
+                        placeholder={t('passwordPlaceholder')}
                         // autoComplete="off"
                         type="password"
                         className="py-4.5 text-lg"
@@ -140,26 +127,26 @@ export function RegisterForm() {
                 />
                 <Field>
                     <Button type="submit" disabled={form.formState.isSubmitting} className="py-5 text-lg cursor-pointer disabled:pointer-events-auto disabled:cursor-not-allowed disabled:opacity-50">
-                        {form.formState.isSubmitting ? "Submitting..." : "Create Account"}
+                        {form.formState.isSubmitting ? t('submitting') : t('submit')}
                     </Button>
                 </Field>
                 <FieldSeparator className="my-0.2">
-                    Or continue with
+                    {t('orContinueWith')}
                 </FieldSeparator>
                 <Field>
                     <Button variant="outline" type="button" className="py-4.5 text-lg cursor-pointer">
                         <GoogleSVG className="size-5" />
-                    Login with Google
+                        {t('google')}
                     </Button>
                     <FieldDescription className="text-center">
-                        Already have an account?{" "}
+                        {t('haveAccount')}
                         <Link href="/auth/login" className="underline underline-offset-4">
-                        Sign in
+                            {t('signIn')}
                         </Link>
                     </FieldDescription>
                 </Field>
             </FieldGroup>
             </form>
-        </>
+        </div>
     );
 }

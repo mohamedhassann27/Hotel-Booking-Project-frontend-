@@ -1,0 +1,69 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "loading": "Loading...",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "search": "Search",
+        "back": "Back",
+        "continue": "Continue",
+        "confirm": "Confirm",
+        "close": "Close"
+    },
+
+    "auth":{
+
+        "login": {
+            "title": "Welcome back",
+            "description": "Sign in to access your account and manage your bookings.",
+            "heroTitle": "Your next escape begins here.",
+            "heroDescription": "Discover exceptional stays and make every journey unforgettable.",
+            "emailLabel": "Email address",
+            "emailPlaceholder": "Enter your email",
+            "passwordLabel": "Password",
+            "passwordPlaceholder": "Enter your password",
+            "forgotPassword": "Forgot your password?",
+            "submit": "Sign in",
+            "submitting": "Signing in...",
+            "orContinueWith": "Or continue with",
+            "noAccount": "Don't have an account?",
+            "signUp": "Sign up",
+            "google": "Sign in with Google"
+        },
+
+        "register": {
+            "title": "Create your account",
+            "description": "Join Aura Stays and discover exceptional places to stay.",
+            "heroTitle": "Begin your journey into extraordinary stays.",
+            "heroDescription": "Discover handpicked retreats, unforgettable escapes, and exceptional hospitality across the globe.",
+            "nameLabel": "Full name",
+            "namePlaceholder": "Enter your full name",
+            "emailLabel": "Email address",
+            "emailPlaceholder": "Enter your email",
+            "passwordLabel": "Password",
+            "passwordPlaceholder": "Create a password",
+            "confirmPasswordLabel": "Confirm password",
+            "confirmPasswordPlaceholder": "Re-enter your password",
+            "forgotPassword": "Forgot your password?",
+            "submit": "Create account",
+            "submitting": "Creating account...",
+            "orContinueWith": "Or continue with",
+            "haveAccount": "Already have an account?",
+            "signIn": "Sign in",
+            "google": "Sign in with Google"
+        }
+    },
+
+    "validation": {
+        "required": "This field is required.",
+        "invalidEmail": "Please enter a valid email address.",
+        "passwordMinLength": "Password must be at least 6 characters.",
+        "passwordsDontMatch": "Passwords do not match."
+    },
+
+    "HomePage": {
+        "title": "Hello world!"
+    }
+}
