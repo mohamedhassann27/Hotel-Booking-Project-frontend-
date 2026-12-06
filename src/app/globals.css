@@ -9,7 +9,7 @@
   --foreground: #171A22;
   --card: #FFFFFF;
   --card-foreground: #171A22;
-  -popover: #FFFFFF;
+  --popover: #FFFFFF; 
   --popover-foreground: #171A22;
   --primary: #C59258;
   --primary-foreground: #FFFFFF;
@@ -17,7 +17,7 @@
   --secondary-foreground: #464B56;
   --muted: #EFECE3;
   --muted-foreground: #6E7482;
-  --accent: rgba(197, 146, 88, 0.12);
+  --accent: rgba(197, 146, 88, 0.12); 
   --accent-foreground: #C59258;
   --destructive: #BD4B43;
   --destructive-foreground: #FFFFFF;
