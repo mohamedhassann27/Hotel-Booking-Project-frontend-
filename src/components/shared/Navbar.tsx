@@ -1,5 +1,3 @@
-"use client";
-
 import { Book, Menu, Sunset, Trees, Zap } from "lucide-react";
 import { cn } from "cn";
 import logo from "@/assets/logo.svg";
@@ -11,6 +9,7 @@ import Link from "next/link";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger,} from "@/components/ui/sheet";
 import LangToggle from "./LangToggle";
 import { ModeToggle } from "./ModeToggle";
+import { getTranslations } from "next-intl/server";
 
 
 interface MenuItem {
@@ -36,55 +35,36 @@ interface NavbarProps {
   };
 }
 
-const defaultProps: NavbarProps = {
+
+const Navbar = async ({ className, ...props }: Partial<NavbarProps>) => {
+  
+  const t=  await getTranslations("homePage.navbar")
+
+  const defaultProps: NavbarProps = {
   menu: [
-    { title: "Home", href: "/" },
-    {
-      title: "Hotels",
-      href: "/hotels",
-      items: [
-        {
-          title: "Blog",
-          description: "The latest industry news, updates, and info",
-          icon: <Book className="size-5 shrink-0" />,
-          href: "#",
-        },
-        {
-          title: "Company",
-          description: "Our mission is to innovate and empower the world",
-          icon: <Trees className="size-5 shrink-0" />,
-          href: "#",
-        },
-        {
-          title: "Careers",
-          description: "Browse job listing and discover our workspace",
-          icon: <Sunset className="size-5 shrink-0" />,
-          href: "#",
-        },
-        {
-          title: "Support",
-          description:
-            "Get in touch with our support team or visit our community forums",
-          icon: <Zap className="size-5 shrink-0" />,
-          href: "#",
-        },
-      ],
+    { title: t('home'), href: "/" },
+    { title: t('hotels'), href: "/hotels",
+      // items: [
+      //   { title: t('blog'), description: "The latest industry news, updates, and info", icon: <Book className="size-5 shrink-0" />, href: "#"},
+      //   { title: t('company'), description: "Our mission is to innovate and empower the world", icon: <Trees className="size-5 shrink-0" />, href: "#"},
+      //   { title: t('careers'), description: "Browse job listing and discover our workspace", icon: <Sunset className="size-5 shrink-0" />, href: "#"},
+      //   { title: t('support'), description:   "Get in touch with our support team or visit our community forums", icon: <Zap className="size-5 shrink-0" />, href: "#",},
+      // ],
     },
-    { title: "About Us", href: "/About Us" },
-    { title: "My Bookings", href: "/my-bookings" },
+    { title: t('about'), href: "/about" },
+    { title: t('myBookings'), href: "/my-bookings" },
   ],
   auth: {
-    login: { title: "Login", href: "/auth/login" },
-    signup: { title: "Join Us", href: "/auth/register" },
+    login: { title: t('login'), href: "/auth/login" },
+    signup: { title: t('join'), href: "/auth/register" },
   },
 };
 
-const Navbar = ({ className, ...props }: Partial<NavbarProps>) => {
   const { menu, auth } = {
     ...defaultProps,
     ...props,
   };
-
+  
   return (
     <header className={cn("py-2.5 bg-white", className)}>
       <div className="container mx-auto">
@@ -104,10 +84,10 @@ const Navbar = ({ className, ...props }: Partial<NavbarProps>) => {
             </div>
             <div className="flex items-center gap-2.5">
                 <Button asChild variant="outline" className="py-2 px-3 text-md">
-                    <a href={auth.login.href}>{auth.login.title}</a>
+                    <Link href={auth.login.href}>{auth.login.title}</Link>
                 </Button>
                 <Button asChild className="py-2 px-3 text-md">
-                    <a href={auth.signup.href}>{auth.signup.title}</a>
+                    <Link href={auth.signup.href}>{auth.signup.title}</Link>
                 </Button>
             </div>
           </div>
@@ -217,15 +197,15 @@ const renderMobileMenuItem = (item: MenuItem) => {
   }
 
   return (
-    <a key={item.title} href={item.href} className="text-md font-semibold">
+    <Link key={item.title} href={item.href} className="text-md font-semibold">
       {item.title}
-    </a>
+    </Link>
   );
 };
 
 const SubMenuLink = ({ item }: { item: MenuItem }) => {
   return (
-    <a
+    <Link
       className="flex min-w-80 flex-row gap-4 rounded-md p-3 leading-none no-underline transition-colors outline-none select-none hover:bg-muted hover:text-accent-foreground"
       href={item.href}
     >
@@ -238,7 +218,7 @@ const SubMenuLink = ({ item }: { item: MenuItem }) => {
           </p>
         )}
       </div>
-    </a>
+    </Link>
   );
 };
 

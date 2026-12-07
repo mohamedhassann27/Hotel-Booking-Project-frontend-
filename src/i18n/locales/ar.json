@@ -63,7 +63,15 @@
         "passwordsDontMatch": "كلمتا المرور غير متطابقتين."
     },
 
-    "HomePage": {
+    "homePage": {
+        "navbar": {
+            "home": "الرئيسية",
+            "hotels": "الفنادق",
+            "about": "حول",
+            "myBookings": "حجوزاتي",
+            "login": "تسجيل الدخول",
+            "join": "انضم إلينا"
+        },
         "title": "أهلًا بالعالم!"
     }
 }

@@ -63,7 +63,16 @@
         "passwordsDontMatch": "Passwords do not match."
     },
 
-    "HomePage": {
+    "homePage": {
+        "navbar":{
+            "home": "Home",
+            "hotels": "Hotels",
+            "about": "About",
+            "myBookings": "My Bookings",
+            "login": "Login",
+            "join": "Join Us"
+        },
+
         "title": "Hello world!"
     }
 }

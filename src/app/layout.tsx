@@ -5,7 +5,6 @@ import { ThemeProvider } from "@/components/shared/ThemeProvider";
 import { Toaster } from "sonner";
 import {NextIntlClientProvider} from 'next-intl';
 import { getLocale } from "next-intl/server";
-import Navbar from "@/components/shared/Navbar";
 
 
 const geistSans = Geist({
