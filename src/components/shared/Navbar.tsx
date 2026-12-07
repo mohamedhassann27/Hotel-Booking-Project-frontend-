@@ -2,7 +2,7 @@
 
 import { Book, Menu, Sunset, Trees, Zap } from "lucide-react";
 import { cn } from "cn";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/logo.svg";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger} from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import { NavigationMenu, NavigationMenuContent, NavigationMenuItem, NavigationMenuLink, NavigationMenuList, NavigationMenuTrigger,} from "@/components/ui/navigation-menu";
@@ -86,11 +86,11 @@ const Navbar = ({ className, ...props }: Partial<NavbarProps>) => {
   };
 
   return (
-    <header className={cn("py-3 bg-white", className)}>
+    <header className={cn("py-2.5 bg-white", className)}>
       <div className="container mx-auto">
         <nav className="hidden grid-cols-[1fr_auto_1fr] items-center justify-center lg:grid max-w-7xl mx-auto">
           <Link href="/" className="flex items-center gap-2 justify-self-start">
-            <Image src={logo} height={48} className="" alt="logo" priority />
+            <Image src={logo} height={50} className="object-contain" alt="logo" priority />
           </Link>
           <NavigationMenu className="justify-self-center">
             <NavigationMenuList className="flex gap-2.5">
@@ -118,9 +118,9 @@ const Navbar = ({ className, ...props }: Partial<NavbarProps>) => {
             <Link href="/" className="flex items-center gap-2">
               <Image
                 src={logo}
-                height={42}
+                height={50}
                 width={120}
-                className="max-h-8 dark:invert"
+                className="object-contain dark:invert"
                 alt="logo"
               />
             </Link>
